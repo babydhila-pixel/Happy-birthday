@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10091b">
+  <meta name="description" content="Sebuah kejutan kecil penuh cinta untuk hari istimewamu.">
+  <title>For My Favorite Person ♥</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="before-birthday">
+  <!-- Halaman pembuka surat cinta -->
+  <section class="love-letter-gate" id="loveLetterGate" aria-label="Surat cinta pembuka">
+    <div class="gate-glow gate-glow-one"></div><div class="gate-glow gate-glow-two"></div>
+    <div class="gate-stars" aria-hidden="true">✦　♡　✧　♥　✦</div>
+    <div class="gate-content">
+      <span class="gate-kicker">A LITTLE SURPRISE FOR YOU</span>
+      <h1 class="gate-title">Aku punya<br><em>surat untukmu.</em></h1>
+      <p class="gate-subtitle">Ada sesuatu dari hati yang ingin kusampaikan...</p>
+      <button class="envelope-button" id="envelopeButton" type="button" aria-label="Buka surat cinta">
+        <span class="envelope-aura"></span>
+        <span class="envelope" id="loveEnvelope">
+          <span class="envelope-back"></span><span class="letter-paper"><span class="paper-heart">♥</span><strong>Untuk Babyy Dhila,</strong><small>my love ♡</small></span>
+          <span class="envelope-front"></span><span class="envelope-flap"></span><span class="envelope-seal">♥</span>
+        </span>
+      </button>
+      <p class="tap-hint" id="tapHint">KLIK AMPLOP UNTUK MEMBUKA SURAT</p>
+      <article class="opened-love-note" id="openedLoveNote" aria-live="polite">
+        <div class="note-decoration">♡</div>
+        <p>Untuk seseorang yang selalu punya tempat istimewa di hatiku,</p>
+        <p>Terima kasih sudah hadir dan membuat dunia terasa lebih indah. Hari ini, aku ingin merayakan kamu dan semua hal baik yang pantas kamu dapatkan.</p>
+        <p class="note-signature">Dengan penuh cinta, <span>♥</span></p>
+        <button class="enter-birthday-button" id="enterBirthdayButton" type="button">BUKA KEJUTAN ULANG TAHUN <span>♡</span></button>
+      </article>
+    </div>
+    <div class="gate-bottom">29 Desemeber 2026 · JUST FOR YOU</div>
+  </section>
+
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="stars" aria-hidden="true"></div><div class="floating-layer" id="floatingLayer" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#top"><span>♥</span> our little universe</a>
+    <a class="top-link" href="#memories">OUR MEMORIES <span>↘</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow"><i></i> A DAY AS SPECIAL AS YOU</div>
+      <h1>Happy Birthday,<br><span class="gradient-text" id="heroName">Fadhila Qurrotu Aini</span><b class="sparkle">✦</b></h1>
+      <p class="intro">Di antara jutaan cerita di dunia,<br>aku bersyukur semesta mempertemukan ceritaku denganmu.</p>
+      <div class="hero-scene">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="float-symbol symbol-one">♡</span><span class="float-symbol symbol-two">✧</span><span class="float-symbol symbol-three">♥</span>
+        <div class="hero-photo tilt-card" id="photoCard">
+          <div class="hero-photo-image photo-fallback"><img src="assets/foto-kekasih.jpg" alt="Foto orang tersayang" onerror="this.parentElement.classList.add('is-empty');this.remove()"><div class="placeholder"><span>♡</span><strong>Our favorite moment</strong><small>Tambahkan foto utama</small></div></div>
+          <div class="hero-photo-caption"><small>MY FAVORITE VIEW</small><strong id="cardName">You & Me</strong><span>♥</span></div>
+          <div class="shine"></div>
+        </div>
+        <div class="scene-note">a thousand memories, one favorite person</div>
+      </div>
+      <a class="scroll-cue" href="#memories"><span></span> SCROLL TO SEE OUR STORY</a>
+    </section>
+
+    <section class="memories section" id="memories">
+      <div class="section-heading reveal"><span class="section-label">LITTLE MOMENTS, BIG FEELINGS</span><h2>Potongan cerita<br><em class="gradient-text">yang selalu kusimpan.</em></h2><p>Setiap foto punya cerita. Dan setiap cerita selalu punya kamu.</p></div>
+      <div class="gallery">
+        <button class="memory-card memory-tall reveal" data-photo="assets/foto-1.jpg" aria-label="Lihat foto kenangan 1"><div class="memory-image photo-fallback"><img src="assets/foto-1.jpg" alt="Kenangan pertama" onerror="this.parentElement.classList.add('is-empty');this.remove()"><div class="placeholder"><span>01</span><b>Our beginning</b><small>Tambahkan foto-1.jpg</small></div></div><span class="memory-caption">the beginning <i>♡</i></span></button>
+        <button class="memory-card reveal" data-photo="assets/foto-2.jpg" aria-label="Lihat foto kenangan 2"><div class="memory-image photo-fallback"><img src="assets/foto-2.jpg" alt="Kenangan kedua" onerror="this.parentElement.classList.add('is-empty');this.remove()"><div class="placeholder"><span>02</span><b>Little happiness</b><small>Tambahkan foto-2.jpg</small></div></div><span class="memory-caption">little happiness <i>♡</i></span></button>
+        <button class="memory-card reveal" data-photo="assets/foto-3.jpg" aria-label="Lihat foto kenangan 3"><div class="memory-image photo-fallback"><img src="assets/foto-3.jpg" alt="Kenangan ketiga" onerror="this.parentElement.classList.add('is-empty');this.remove()"><div class="placeholder"><span>03</span><b>My safe place</b><small>Tambahkan foto-3.jpg</small></div></div><span class="memory-caption">my safe place <i>♡</i></span></button>
+        <button class="memory-card memory-wide reveal" data-photo="assets/foto-4.jpg" aria-label="Lihat foto kenangan 4"><div class="memory-image photo-fallback"><img src="assets/foto-4.jpg" alt="Kenangan keempat" onerror="this.parentElement.classList.add('is-empty');this.remove()"><div class="placeholder"><span>04</span><b>Favorite days</b><small>Tambahkan foto-4.jpg</small></div></div><span class="memory-caption">favorite days <i>♡</i></span></button>
+        <button class="memory-card reveal" data-photo="assets/foto-5.jpg" aria-label="Lihat foto kenangan 5"><div class="memory-image photo-fallback"><img src="assets/foto-5.jpg" alt="Kenangan kelima" onerror="this.parentElement.classList.add('is-empty');this.remove()"><div class="placeholder"><span>05</span><b>Just us</b><small>Tambahkan foto-5.jpg</small></div></div><span class="memory-caption">just us <i>♡</i></span></button>
+        <button class="memory-card reveal" data-photo="assets/foto-6.jpg" aria-label="Lihat foto kenangan 6"><div class="memory-image photo-fallback"><img src="assets/foto-6.jpg" alt="Kenangan keenam" onerror="this.parentElement.classList.add('is-empty');this.remove()"><div class="placeholder"><span>06</span><b>Endless smiles</b><small>Tambahkan foto-6.jpg</small></div></div><span class="memory-caption">endless smiles <i>♡</i></span></button>
+        <button class="memory-card memory-wide reveal" data-photo="assets/foto-7.jpg" aria-label="Lihat foto kenangan 7"><div class="memory-image photo-fallback"><img src="assets/foto-7.jpg" alt="Kenangan ketujuh" onerror="this.parentElement.classList.add('is-empty');this.remove()"><div class="placeholder"><span>07</span><b>My best story</b><small>Tambahkan foto-7.jpg</small></div></div><span class="memory-caption">my best story <i>♡</i></span></button>
+        <button class="memory-card reveal" data-photo="assets/foto-8.jpg" aria-label="Lihat foto kenangan 8"><div class="memory-image photo-fallback"><img src="assets/foto-8.jpg" alt="Kenangan kedelapan" onerror="this.parentElement.classList.add('is-empty');this.remove()"><div class="placeholder"><span>08</span><b>To more memories</b><small>Tambahkan foto-8.jpg</small></div></div><span class="memory-caption">to more memories <i>♡</i></span></button>
+      </div>
+      <p class="gallery-hint">✦ Klik foto untuk melihat lebih dekat ✦</p>
+    </section>
+
+    <section class="quote-section section reveal"><div class="quote-mark">“</div><p>Aku tidak butuh hari yang sempurna.<br><span class="gradient-text">Aku hanya ingin lebih banyak hari bersamamu.</span></p><small>— A LITTLE NOTE FROM MY HEART —</small></section>
+
+    <section class="letter-section section" id="message">
+      <div class="section-label reveal">Fadhillah qurrotu aini</div>
+      <article class="letter reveal"><div class="letter-top"><span>♡</span><span>29 · 12 · 2026</span></div>
+        <h2>Untuk kamu,<br>yang selalu jadi alasan senyumku.</h2>
+        <p>Selamat ulang tahun, sayang. Terima kasih sudah hadir dan membuat hal-hal sederhana terasa istimewa. Semoga di usia yang baru ini, lebih banyak kebahagiaan datang menghampirimu.</p>
+        <p>Semoga semua langkahmu dimudahkan, semua impianmu menemukan jalannya, dan senyummu selalu punya alasan untuk kembali. Jangan lupa bahagia, ya. Kamu pantas mendapatkan banyak hal baik.</p>
+        <p class="letter-last">Aku tidak menjanjikan hari-hari yang selalu sempurna. Tapi aku ingin terus ada, menemani cerita dan merayakan hal-hal kecil bersamamu.</p>
+        <div class="signature">With all my love, <span>♥</span></div>
+      </article>
+    </section>
+
+    <section class="wish-section section"><div class="wish-orb">✧</div><div class="section-label">MAKE A WISH</div><h2>Pejamkan mata.<br><span class="gradient-text">Buat satu harapan.</span></h2><p>Semoga semua doa baikmu menemukan jalannya.</p><button class="wish-button" id="wishButton"><span>✦</span> Aku sudah membuat harapan <span>✦</span></button><div class="wish-result" id="wishResult" aria-live="polite">Semoga tahun ini menjadi bab paling indah dalam hidupmu. ✨</div>
+      <div class="secret-surprise"><span class="section-label">A LITTLE SECRET FOR YOU</span><p>Ada satu pesan kecil yang sengaja aku simpan untukmu.</p><button class="secret-surprise-button" id="secretSurpriseButton" type="button"><span aria-hidden="true">✉</span> BUKA PESAN RAHASIA <span aria-hidden="true">♡</span></button><small>Ketuk amplopnya dan temukan kejutan kecil dariku.</small></div>
+    </section>
+  </main>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto kenangan"><button class="lightbox-close" id="lightboxClose" aria-label="Tutup">×</button><img id="lightboxImage" alt="Foto kenangan diperbesar"></div>
+  <div class="secret-message-overlay" id="secretMessageOverlay" aria-hidden="true">
+    <section class="secret-message-card" role="dialog" aria-modal="true" aria-labelledby="secretMessageTitle">
+      <button class="secret-message-close" id="secretMessageClose" type="button" aria-label="Tutup pesan">×</button>
+      <div class="secret-envelope" aria-hidden="true">💌</div>
+      <span class="section-label">A MESSAGE FROM MY HEART</span>
+      <h2 id="secretMessageTitle">Untuk Kamu Sayangku</h2>
+      <p>Kalau suatu hari kamu merasa lelah, ingatlah bahwa ada seseorang yang selalu berharap hal-hal baik datang kepadamu.</p>
+      <p>Terima kasih sudah menjadi bagian indah dalam ceritaku. Aku mungkin tidak selalu punya kata-kata yang sempurna, tapi aku selalu punya alasan untuk bersyukur karena mengenalmu.</p>
+      <p class="secret-message-last">Semoga kita terus punya banyak cerita sederhana yang bisa dikenang bersama. Aku sayang kamu. ♥</p>
+      <div class="secret-message-signature">from muhammad faqih wirahadi wijaya kusuma ✦</div>
+    </section>
+  </div>
+
+  <!-- Musik dan suara diatur melalui file pada folder assets, bukan upload di halaman. -->
+  <audio id="backgroundMusic" src="assets/music/background.mp3" loop preload="auto"></audio>
+  <footer><span>from <b>♥</b> muhammad faqih wirahadi wijaya kusuma</span><div>© 2026 · Baby dhilaa</div></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
