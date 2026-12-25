@@ -1,1 +1,2 @@
-Letakkan file musik pilihanmu di folder ini dengan nama background.mp3.
+Opsional: letakkan suara ledakan Love Magical di sini dengan nama love-magical.mp3.
+Jika tidak ada, efek suara sintetis bawaan akan digunakan.
